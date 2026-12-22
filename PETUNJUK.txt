@@ -1,0 +1,28 @@
+SAJI RASA — WEBSITE RESTORAN DEMO
+
+Cara membuka
+1. Ekstrak seluruh isi ZIP ke satu folder.
+2. Buka index.html dengan Chrome, Edge, atau browser modern.
+3. Semua foto dan tampilan tersedia secara lokal tanpa internet.
+
+Fitur
+- Menu responsif, pencarian, kategori, dan pengurutan harga
+- Detail hidangan dan informasi alergen contoh
+- Favorit dan keranjang yang diingat di browser
+- Pesanan makan di tempat atau bawa pulang
+- Formulir reservasi, informasi kunjungan, dan pertanyaan umum
+
+Mengubah isi
+- app.js: daftar menu, harga, deskripsi, dan alergen contoh
+- index.html: nama restoran, informasi lokasi, jam buka, dan teks
+- styles.css: warna, tipografi, dan tata letak
+- assets: foto menu dan interior
+
+Catatan penggunaan
+Website ini adalah demo frontend. Pesanan dan reservasi disimpan di browser
+perangkat, belum dikirim ke restoran. Tidak ada pembayaran atau pemeriksaan
+stok dan ketersediaan meja secara langsung. Untuk penggunaan operasional,
+hubungkan ke layanan server dan sistem restoran, serta tetapkan pengelolaan
+data pelanggan. Ganti informasi contoh dan verifikasi alergen dengan staf.
+
+Foto contoh bersumber dari Unsplash.
